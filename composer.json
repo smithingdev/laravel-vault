@@ -1,0 +1,48 @@
+{
+    "name": "smithingdev/laravel-vault",
+    "description": "A small, focused Laravel client for HashiCorp Vault: AppRole/token auth and KV2 secret CRUD.",
+    "keywords": ["laravel", "vault", "hashicorp", "kv2", "secrets", "approle"],
+    "license": "MIT",
+    "require": {
+        "php": "^8.2",
+        "illuminate/http": "^11.0|^12.0|^13.0",
+        "illuminate/support": "^11.0|^12.0|^13.0"
+    },
+    "require-dev": {
+        "larastan/larastan": "^3.0",
+        "orchestra/testbench": "^9.0|^10.0|^11.0",
+        "pestphp/pest": "^3.0|^4.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Smithingdev\\Vault\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Smithingdev\\Vault\\Tests\\": "tests/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Smithingdev\\Vault\\VaultServiceProvider"
+            ],
+            "aliases": {
+                "Vault": "Smithingdev\\Vault\\Facades\\Vault"
+            }
+        }
+    },
+    "config": {
+        "allow-plugins": {
+            "pestphp/pest-plugin": true
+        },
+        "sort-packages": true
+    },
+    "scripts": {
+        "test": "pest",
+        "analyse": "phpstan analyse"
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}

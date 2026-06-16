@@ -1,0 +1,14 @@
+includes:
+    - vendor/larastan/larastan/extension.neon
+
+parameters:
+    level: 6
+    paths:
+        - src
+        - config
+    ignoreErrors:
+        # env() inside a config file is the correct pattern; Larastan can't
+        # detect a package's config/ as the Laravel config dir without an app.
+        -
+            identifier: larastan.noEnvCallsOutsideOfConfig
+            path: config/*.php
