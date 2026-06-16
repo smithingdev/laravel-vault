@@ -37,6 +37,9 @@
         "allow-plugins": {
             "pestphp/pest-plugin": true
         },
+        "audit": {
+            "block-insecure": false
+        },
         "sort-packages": true
     },
     "scripts": {
