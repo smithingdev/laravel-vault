@@ -1,5 +1,11 @@
 # smithingdev/laravel-vault
 
+[![Latest Version on Packagist](https://img.shields.io/packagist/v/smithingdev/laravel-vault.svg?style=flat-square)](https://packagist.org/packages/smithingdev/laravel-vault)
+[![Tests](https://img.shields.io/github/actions/workflow/status/smithingdev/laravel-vault/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/smithingdev/laravel-vault/actions/workflows/tests.yml)
+[![Total Downloads](https://img.shields.io/packagist/dt/smithingdev/laravel-vault.svg?style=flat-square)](https://packagist.org/packages/smithingdev/laravel-vault)
+[![PHP Version](https://img.shields.io/packagist/php-v/smithingdev/laravel-vault.svg?style=flat-square)](https://packagist.org/packages/smithingdev/laravel-vault)
+[![License](https://img.shields.io/packagist/l/smithingdev/laravel-vault.svg?style=flat-square)](LICENSE)
+
 A small, focused Laravel client for [HashiCorp Vault](https://www.vaultproject.io/): AppRole/token authentication and KV2 secret CRUD. No domain assumptions — just the transport.
 
 ## Requirements
